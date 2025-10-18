@@ -1,0 +1,227 @@
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.bgBlack {
+  background-color: #000;
+}
+
+h3 {
+  font-size: 1.1rem !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+body {
+  background-color: #000;
+  color: fff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark theme */
+body.dark {
+  background-color: #f3f3f3;
+  color: #000;
+}
+
+body.dark .bg-gray-800.rounded-md,
+body.dark .bg-gray-800.rounded-lg {
+  background-color: #fff;
+}
+
+body.dark .text-lg.text-white {
+  color: #000 !important;
+}
+
+body.dark .carousel-caption p {
+  color: #000 !important;
+}
+
+body.dark .text-gray-300 {
+  color: oklch(0.68 0 0);
+}
+
+body.dark .bg-black {
+  background-color: #f3f3f3 !important;
+}
+
+body.dark h2.text-1xl.font-bold {
+  color: #000 !important;
+}
+
+p.font-semibold {
+  font-size: 1rem;
+}
+
+body.dark .text-\[\#ffffff\] {
+  color: #000000 !important;
+}
+
+body.dark .transition-all.duration-300.bg-gray-800,
+body.dark .appearance-none.w-full.bg-gray-800 {
+  background-color: #bebebe;
+}
+
+body.dark .transition-all.duration-300.bg-gray-800 {
+  background-color: #bebebe;
+}
+
+body.dark .opacity-35 {
+  opacity: 15%;
+}
+
+body.dark .text-lg.text-gray-300 {
+  color: #000000;
+}
+
+body.dark .text-gray-400 {
+  color: #646464;
+}
+
+body.dark .bg-\[\#111\] {
+  background-color: #fff;
+}
+
+body.dark .bg-\[\#111\].p-8.rounded-lg,
+body.dark .bg-\[\#111\].p-8.rounded-lg .text-white.w-6.h-6 {
+  color: #000 !important;
+}
+
+body.dark .bg-\[\#0d0d0d\].py-10 {
+  background-color: #fff;
+}
+
+body.dark .bg-\[\#111\].p-6.rounded-lg {
+  background-color: #f3f3f3 !important;
+}
+
+body.dark .bg-\[\#111\] .text-xl.font-semibold {
+  color: #000 !important;
+}
+
+body.dark .text-2xl.mb-6,
+body.dark .text-2xl.mb-4 {
+  color: #000 !important;
+}
+
+body.dark .bg-white\/5 .text-white.flex,
+body.dark .font-semibold.text-gray-200.text-sm {
+  color: #000 !important;
+}
+
+body.dark form .text-gray-300.text-sm,
+body.dark .text-md.font-bold,
+body.dark .text-xl.font-semibold.mb-0,
+body.dark .text-xl.font-semibold,
+body.dark .text-2xl.font-bold.text-white {
+  color: #000 !important;
+}
+
+body.dark .bg-gray-900.p-3.rounded-md {
+  background-color: #f3f3f3;
+}
+
+body.dark .text-gray-300.uppercase.border-b.bg-gray-900 {
+  color: #000;
+  background-color: #fff;
+}
+
+body.dark table .bg-gray-800 {
+
+  background-color: #f5f5f5;
+  color: #000;
+}
+
+.custom-border {
+  border-bottom: solid 1px #364153 !important;
+}
+
+body.dark .custom-border {
+  border-bottom: solid 1px #ccc !important;
+  border-left: solid 1px #ccc !important;
+  border-right: solid 1px #ccc !important;
+}
+
+body.dark .border-gray-700\! {
+  border-color: #dedede !important;
+}
+
+
+.bg-red-500 {
+  background-color: oklch(0.53 0.22 29.14);
+}
+
+body.dark .text-white.p-6 .text-2xl.font-semibold {
+  color: #000;
+}
+
+body.dark .rounded.font-bold.text-white.text-lg {
+  color: #fff !important;
+}
+
+body.dark .rounded.bg-gray-700.text-white {
+  background-color: #f1f1f1;
+}
+
+body.dark .justify-between.items-center p.font-semibold {
+  color: #000;
+}
+
+body.dark .text-left.space-y-2.bg-gray-700.rounded-md {
+  background-color: #f1f1f1;
+}
+
+body.dark .text-darkbold {
+  color: #000;
+}
+
+body.dark .carousel-item .my-3.text-white {
+  color: #000 !important;
+}
+
+body.dark .carousel-indicators [data-bs-target] {
+  background-color: #8c8888;
+}
+
+body.dark .relative.mb-5 .text-white {
+  color: #000 !important;
+}
+
+
+
+/* CarouselBanner.css */
+.carousel-caption {
+  position: static !important;
+  transform: none !important;
+  padding: 0;
+}
+
+.display-5.fw-bold {
+  font-weight: 400;
+}
+
+
+/* .text-\[\#eba414\] {
+
+  color: #ff6347;
+}
+
+.bg-\[\#eba414\] {
+  background: #ff6347;
+} */
+
+/* You can define other styles too */
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+footer p {
+  margin-bottom: 0;
+}

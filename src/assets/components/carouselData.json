@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "price": 250,
+        "title": {
+            "highlight": "Delicious",
+            "main": "Chicken Biryani"
+        },
+        "name": "Delicious Chicken Biryani",
+        "description": "Experience the royal flavors of our Chicken Biryani — long-grain basmati rice layered with marinated chicken, slow-cooked with aromatic Indian spices, caramelized onions, and saffron. Each bite is infused with rich flavors and warmth that remind you of home-cooked comfort. Served with raita and love.",
+        "image": "https://static.vecteezy.com/system/resources/thumbnails/048/067/082/small_2x/biryani-dish-malabar-biryani-with-thalassery-chicken-isolated-illustration-on-a-transparent-background-png.png"
+    },
+    {
+        "id": 2,
+        "price": 250,
+        "title": {
+            "highlight": "Juicy",
+            "main": "Grilled Burger"
+        },
+        "name": "Juicy Grilled Burger",
+        "description": "Sink your teeth into our handcrafted grilled burger — made with a thick, juicy beef or chicken patty grilled to perfection, layered with fresh lettuce, tomato, onions, pickles, and melted cheese. Nestled in a soft, toasted bun and topped with our signature sauce, this burger delivers the perfect blend of smoky, savory, and creamy in every bite.",
+        "image": "https://img.pikbest.com/png-images/20241202/tasty-fresh-beef-burger-with-delicious-cheese-free-png-and-clipart_11160704.png!w700wp"
+    },
+    {
+        "id": 3,
+        "price": 350,
+        "title": {
+            "highlight": "Cheesy",
+            "main": "Hot Pizza"
+        },
+        "name": "Cheesy Hot Pizza",
+        "description": "Our wood-fired pizza is a celebration of flavor — a golden, crispy crust topped with rich tomato sauce, stretchy mozzarella, and a medley of premium toppings. Whether you like it classic with olives and peppers or bold with spicy chicken and jalapeños, each slice promises gooey goodness and irresistible aroma straight from the oven.",
+        "image": "https://img.pikbest.com/origin/10/09/48/34kpIkbEsT3tJ.png!bw700"
+    }
+]
